@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Weather App — Exemplo</title>
+    <link rel="stylesheet" href="src/css/styles.css">
+  </head>
+  <body>
+    <main class="container">
+      <h1>Clima Agora</h1>
+      <form id="searchForm" class="search" autocomplete="off">
+        <input id="cityInput" type="search" placeholder="Digite uma cidade (ex: Lisbon)" required />
+        <button id="searchBtn" type="submit">Buscar</button>
+      </form>
+      <section id="status" class="status" aria-live="polite"></section>
+      <section id="result" class="result hidden">
+        <h2 id="place"></h2>
+        <div id="weather"></div>
+      </section>
+    </main>
+    <script type="module" src="src/js/app.js"></script>
+  </body>
+</html>

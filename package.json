@@ -1,0 +1,10 @@
+{
+  "name": "weather-example",
+  "version": "0.1.0",
+  "description": "App de exemplo que busca clima usando Open-Meteo",
+  "private": true,
+  "scripts": {
+    "start": "npx http-server -c-1 -p 8080"
+  },
+  "devDependencies": {}
+}
